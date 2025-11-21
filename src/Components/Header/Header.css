@@ -1,0 +1,131 @@
+header{
+    height: auto;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+}
+.navTopSection{
+    height: 100px;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+.topLeftSection{
+    width: auto;
+    /* border: 2px solid blue; */
+    display: flex;
+    align-items: center;
+}
+#main_logo{
+    height: 60px;
+    width: 230px;
+    padding:10px 0;
+    cursor: pointer;
+}
+.topRightSection{
+    height: 70px;
+    width: 820px;
+    /* border: 2px solid black; */
+    display: flex;
+    align-items: center;   
+    gap:20px; 
+    /* padding:10px 0; */
+}
+.workTimeContainer{
+    height: 100%;
+    width: 350px;
+    /* border: 2px solid black; */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.icon_container{
+    height: 40px;
+    width: 40px;
+    border-radius: 100%;
+    background-color: #07adf4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#clcokIcon{
+    height: 30px;
+    width: 30px;
+    /* color: white; */
+}
+#mailkIcon{
+    height: 18px;
+    width: 20px;
+}
+#phoneIcon{
+    height: 25px;
+    width: 15px;
+}
+.text_container{
+    /* border: 2px solid orange; */
+    padding: 10px 0;
+    display: flex;
+    flex-direction: column;
+}
+#callTextContainer{
+    width: 100%;
+}
+.workTime{
+    font-size: 13.5px;
+    font-family: "Poppins", sans-serif;
+    color: #6a6a6a;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+.workTimeday{
+    color: #6a6a6a;
+    font-size: 12.5px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    letter-spacing: 1.5px;
+}
+
+.navBottomSection{
+    /* border: 2px solid red; */
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+.navbarLeftSection{
+    width: 650px;
+    /* border: 2px solid blue; */
+    padding: 10px 0;
+}
+ol{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    gap: 40px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+.navbarRightSection{
+    display: flex;
+    gap: 10px;
+    /* margin-right: 10px;    */
+}
+ol li a{
+    text-decoration: none;
+    color:#6a6a6a;
+    font-weight: bold;
+}
+ol li a:hover{
+    color: #07adf4;
+    /* border-bottom: 2px solid #07adf4; */
+    transition: all 0.3s ease-in-out;
+}
+#socialMediaIcons{
+    width: 250px;
+    cursor: pointer;
+}

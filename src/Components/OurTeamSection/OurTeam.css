@@ -1,0 +1,67 @@
+section{
+    /* border: 2px solid red; */
+    height: auto;
+}
+.topContainer{
+    height: 200px;
+    width: 90%;
+    margin: 0 auto;
+    /* border: 2px solid black; */
+    text-align: center;
+    margin-top: 50px;
+}
+.topSectionHeading{
+    font-size: 45px;
+    color: #6a6a6a;
+    font-weight: bold;
+    padding: 20px 0;
+    font-family: "Poppins", sans-serif;
+}
+.topSectionDescription{
+    text-align: center;
+    font-size: 14px;
+    max-width: 100%;
+    margin: 0 auto;
+    color: #6a6a6a;
+    line-height: 25px;
+    font-family: "Poppins", sans-serif;
+}
+.bottomContainer{
+    height: auto;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0 50px 0;
+}
+.firstCard{
+    width: 280px;
+    height: auto;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#first_doctor_image{
+    height: 200px;
+    width: 200px;
+}
+.doctor_name{
+    font-size: 20px;
+    color: #6f6f6e;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    padding-top: 25px;
+}
+.doctor_description{
+    font-size: 14px;
+    color: #6f6f6e;
+    font-family: "Montserrat", sans-serif;
+    padding-top: 8px;
+    margin-bottom: 20px;
+}
+#first_card_social_media_icon{
+    height:30px;
+}

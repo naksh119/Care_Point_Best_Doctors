@@ -1,0 +1,58 @@
+.AchivementSection{
+    height: 450px;
+    /* border: 2px solid red; */
+    background-image: url('/images/achivement_section_bg_image.png');
+    background-repeat: none;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.firstAchivementCard{
+    height:300px;
+    width: 300px;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 50px; */
+}
+#achivemnt_First_card_icon{
+    height:70px;
+    width: 70px;
+}
+.firstAchivementCardNumbers{
+    font-size: 40px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    margin-left: 30px;
+    padding: 12px 0 0 0;
+}
+hr{
+    width: 50px;
+    border: 2px solid #ffffff;
+}
+.firstAchivementCardDescription{
+    /* border: 2px solid red; */
+    width: 30%;
+    text-align: center;
+    color: #ffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+.secondAchivementCardNumbers{
+    font-size: 40px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    padding: 12px 0 0 0;
+}
+.thirdAchivementCardNumbers{
+    font-size: 40px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    padding: 12px 0 0 0;
+}

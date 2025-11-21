@@ -1,0 +1,140 @@
+.footer_container {
+  height: auto;
+  /* border: 2px solid black; */
+  background-color: #171717;
+  padding: 100px 30px;
+  display: flex;
+  gap:10px
+}
+.getInTouchFooterContainer {
+  /* border: 2px solid white; */
+  width: 300px;
+  height: auto;
+  padding: 20px 0;
+}
+.getInTouchFooterHeading {
+    color:#ffffff;
+    margin-bottom: 100px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+.getInTouchlist{
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+.getInTouchCards{
+    display: flex;
+    gap: 25px;
+    font-size: 15px;
+    font-family: "poppins", sans-serif;
+    color: #8d8d8d;
+}
+.getInTouchCards img{
+    height: 40px;
+    width: 50px;
+}
+#getInTouchPhone{
+    height: 50px;
+    width: 40px;
+}
+#getInTouchMap{
+    height: 40px;
+    width: 50px;
+}
+.getInTouchCardText{
+    display: flex;
+    flex-direction: column;
+}
+#footerSocialMedia{
+margin-top: 60px;
+}
+
+.linkServices_conatiner{
+  /* border: 2px solid white; */
+  width: auto;
+  height: auto;
+  padding: 20px 5px;
+}
+.linkServices_list{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 20px 0 20px;
+}
+.linkServices_list_item{
+    font-family: "poppins", sans-serif;
+    display: flex;
+    gap: 30px;
+}
+.linkServices_list_item a{
+    text-decoration: none;
+    color: #8d8d8d;
+}
+.linkServices_list_item img{
+    height: 20px;
+    width: 20px;
+}
+.linkServicesFooterHeading{
+    text-align: center;
+    color:#ffffff;
+    margin-bottom: 100px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+.footerFormContainer{
+  /* border: 2px solid white; */
+  width: 350px;
+  height: auto;
+  padding: 20px 10px;
+}
+.footerFormHeading{
+     text-align: center;
+    color:#ffffff;
+    margin-bottom: 100px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+.formcontent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.formcontent input{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+    border-bottom: 2px solid #8d8d8d;
+    color: white;
+}
+textarea{
+    width: 100%;
+    padding: 5px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+    border-bottom: 2px solid #8d8d8d;
+    color: white;
+}
+#footerFormButton{
+    width: 500px;
+}
+.copyWriteContainer{
+   height: 90px;
+    /* border: 2px solid red; */
+    background-color: #1a1a1a;
+    color: #5d5252;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "poppins", sans-serif;
+    font-size: 16px;
+}

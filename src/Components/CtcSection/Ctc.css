@@ -1,0 +1,17 @@
+.ctcContainer{
+    height: 150px;
+    /* border: 2px solid black; */
+    background-color: #e2e2e2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.ctcText{
+    font-size: 20px;
+    font-family: "poppins", sans-serif;
+    font-weight: bold;
+    color: #494949;
+    letter-spacing: 2px;
+    padding-top: 20px;
+}

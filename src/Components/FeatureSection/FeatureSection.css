@@ -1,0 +1,62 @@
+.feature_section{
+    height: 300px;
+    /* border: 2px solid black; */
+    display: flex;
+}
+.firstFeatureCardSection{
+    width: 300px;
+    height: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+     padding: 0 8px;
+    color: #ffffff;
+}
+#feature_one_card{
+    /* border: 2px solid black; */
+    background-color: #43b1d2;
+}
+.feature_content_circle{
+    height: 60px;
+    width: 60px;
+    border-radius: 100%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#feature_one_icon{
+    height: 40px;
+    width: 40px;
+}
+.firstSectionCardContent{
+    /* border: 2px solid black; */
+    text-align: center;
+}
+.firstSectionCardHeading{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+    padding: 10px 0 0 0;
+}
+.firstSectionCardDescription{
+    font-size: 12px;
+    font-weight: 400;
+    color: #f0f0f0;
+    font-family: "Poppins", sans-serif;
+    margin-top: 15px;
+    line-height: 20px;
+}
+#feature_two_card{
+    background-color: #3fb6c6;
+}
+
+#feature_three_card{
+    background-color: #3cbbbb;
+}
+#feature_four_card{
+    background-color: #37c3a8;
+}

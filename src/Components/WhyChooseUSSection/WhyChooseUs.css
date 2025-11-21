@@ -1,0 +1,99 @@
+.why_choose_us_section{
+    height: auto;
+    /* border:2px solid black */
+}
+.why_choose_us_top_container{
+    height: 250px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.whyChooseUSTopContainerHeading{
+    font-size: 45px;
+    color: #6a6a6a;
+    font-weight: bold;
+    padding: 20px 0;
+    font-family: "Poppins", sans-serif;
+}
+.whyChooseUSTopContainerDescription{
+    text-align: center;
+    font-size: 14px;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #6a6a6a;
+    line-height: 25px;
+    font-family: "Poppins", sans-serif;
+}
+.why_choose_us_bottom_container{
+    height: 600px;
+    /* border: 2px solid red ; */
+    display: flex;
+}
+.leftsection{
+    width: 400px;
+    /* border: 2px solid green; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    padding: 0 20px;
+}
+.leftTopcontainerBox{
+    height: auto;
+    padding: 20px 0;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+}
+.leftTopcontent{
+    /* border : 2px solid blue; */
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+}
+.iconConatiner{
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    background-color: #07adf4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#why_choose_us_first_card_icon{
+    height: 30px;
+    width: 30px;
+}
+.leftTopContentHeading{
+    font-size: 34px;
+    font-weight: bold;
+    color: #6a6a6a;
+    font-family: "Poppins", sans-serif;
+}
+.leftTopContentdescription{
+    font-size: 15px;
+    line-height: 22px;
+    font-family: "Poppins", sans-serif;
+    color: #b4b4b4;
+    margin-top: 20px;
+}
+.middlesection{
+    width: 400px;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+}
+.rightsection{
+    width: 400px;
+    /* border: 2px solid green; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    padding: 0 20px;
+}
